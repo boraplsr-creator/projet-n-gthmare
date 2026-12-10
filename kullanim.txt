@@ -1,0 +1,10 @@
+PROJECT NIGHTMARE — OYUN SİTESİ
+
+Ana sayfadaki “Tarayıcıda oyna” düğmesi oyunu indirmeden açar.
+İndirme bölümündeki “HTML dosyasını indir” düğmesi project-nightmare.html dosyasını kaydeder.
+
+Oynamak için WebGL destekli bir masaüstü tarayıcısı, klavye, fare ve internet bağlantısı gerekir.
+Tanıtım çizimi ve kat planı temsilidir; oyun içi ekran görüntüsü değildir.
+
+Yerel önizleme için index.html, project-nightmare.html ve assets/ klasörünü aynı dizinde tut.
+Netlify bu projeyi ek bir derleme adımı olmadan statik site olarak sunar.
